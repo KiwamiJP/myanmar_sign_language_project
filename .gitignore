@@ -1,0 +1,357 @@
+# Virtual Environments (ALL)
+venv*/
+env*/
+ENV*/
+.venv*/
+venv.bak*/
+env.bak*/
+python-env*/
+pyenv*/
+
+# Project Specific
+venv311/
+venv311*/
+
+# Datasets & Models (REGENERATE)
+datasets/
+models/
+logs/
+checkpoints/
+
+# Data Files
+*.csv
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.keras
+*.h5
+*.pb
+*.tflite
+*.onnx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+.Python
+build/
+dist/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+
+# Pip
+pip-cache/
+__pypackages__/
+
+# Env
+.env
+.env.*# Virtual Environments (ALL VARIANTS)
+venv*/
+env*/
+ENV*/
+.venv*/
+_venv*/
+venv.bak/
+env.bak/
+.venv/
+env.bak/
+python-env*/
+pyenv*/
+
+# Specific to your project
+venv311/
+venv311*/
+
+# Pip cache
+pip-cache/
+__pypackages__/
+
+# Rest of previous .gitignore...
+__pycache__/
+*.py[cod]
+.DS_Store
+datasets/
+models/
+*.csv
+*.npy
+*.keras
+*.h5
+# Myanmar Sign Language Project .gitignore
+# =======================================
+
+# Python Virtual Environments
+venv*/
+env*/
+ENV/
+venv.bak/
+env.bak/
+.venv/
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ALL Raw Videos & Data (REGENERATE)
+**/datasets/raw_videos/
+**/datasets/processed/
+**/datasets/
+datasets/
+models/
+logs/
+*.csv
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
+*.gif
+*.keras
+*.h5
+*.pb
+*.tflite
+*.onnx
+
+# Training Outputs
+checkpoints/
+runs/
+lightning_logs/
+wandb/
+tensorboard/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+jupyter_notebooks/
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.vscode-test/
+.vscode/settings.json
+.idea/workspace.xml
+
+# OS Generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Thumbs.db:encryptable
+.recyca.sh
+.fseventsd
+.mds
+.VolumeIcon.icns
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Windows
+$RECYCLE.BIN/
+System Volume Information/
+
+# Linux
+*~
+
+# Environment
+.env
+.env.local
+.env.*.local
+.env.backup
+
+# Testing
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.pytest_cache/
+
+# Temporary
+tmp/
+temp/
+# Myanmar Sign Language Project .gitignore
+# =======================================
+
+# Python Virtual Environments
+venv*/
+env*/
+ENV/
+venv.bak/
+env.bak/
+.venv/
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Project Data (Large Files - REGENERATE)
+datasets/raw_videos/
+datasets/processed/
+models/
+logs/
+*.csv
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
+*.keras
+*.h5
+*.pb
+*.tflite
+*.onnx
+
+# Training Outputs
+checkpoints/
+runs/
+lightning_logs/
+wandb/
+tensorboard/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+jupyter_notebooks/
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.vscode-test/
+.vscode/settings.json
+.idea/workspace.xml
+
+# OS Generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Thumbs.db:encryptable
+.recyca.sh
+.fseventsd
+.mds
+.VolumeIcon.icns
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Windows
+$RECYCLE.BIN/
+System Volume Information/
+
+# Linux
+*~
+
+# Environment
+.env
+.env.local
+.env.*.local
+.env.backup
+
+# Testing
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.pytest_cache/
+
+# Temporary
+tmp/
+temp/
+
